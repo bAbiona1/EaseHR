@@ -1,6 +1,8 @@
 # EaseHR
 
-A web-based human resource management interface for employees and managers, connecting everyday HR workflows to a REST API.
+A product design project for an employee and manager HR workspace, with a web interface and REST API integration.
+
+**Primary focus:** UI/UX and product design for everyday HR workflows. The technical implementation below describes the repository, not an assertion of individual engineering ownership.
 
 **[Live application](https://ease-hr.vercel.app/)**
 
